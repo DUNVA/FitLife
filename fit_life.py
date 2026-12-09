@@ -18,10 +18,10 @@ while True:
 # Ввод параметров тела с проверкой на дробное число с точкой
 while True:
     try:
-        user_height = float(input('Введите свой рост в метрах: '))
+        user_weight = float(input('Введите свой вес в кг: '))
         while True:
             try:
-                user_weight = float(input('Введите свой вес в кг: '))
+                user_height = float(input('Введите свой рост в метрах: '))
                 break
             except ValueError:
                 print('Пожалуйста, введите дробное число с "."')
