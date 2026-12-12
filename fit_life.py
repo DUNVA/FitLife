@@ -2,7 +2,6 @@ STANDART_WATER_BALANCE = 30
 WATER_SCALE = 1000
 
 
-print(' ')
 user_name = str.title(input('Добро пожаловать!, Введите свое имя: '))
 
 
@@ -10,21 +9,33 @@ user_name = str.title(input('Добро пожаловать!, Введите с
 while True:
     try:
         user_age = int(input(f'{user_name}, введите свой возраст:'))
+        if user_age <= 0:
+            print('Пожалуйста введите число больше 0')
+            continue
         break
     except ValueError:
         print('Пожалуйста введите целое число')
 
 
-# Ввод параметров тела с проверкой на дробное число с точкой
+# Ввод веса пользователя с проверкой на дробное число с точкой
 while True:
     try:
         user_weight = float(input('Введите свой вес в кг: '))
-        while True:
-            try:
-                user_height = float(input('Введите свой рост в метрах: '))
-                break
-            except ValueError:
-                print('Пожалуйста, введите дробное число с "."')
+        if user_weight <= 0:
+            print('Пожалуйста введите число больше 0')
+            continue
+        break
+    except ValueError:
+        print('Пожалуйста, введите дробное число с "."')
+
+
+# Ввод роста пользователя с проверкой на дробное число с точкой
+while True:
+    try:
+        user_height = float(input('Введите свой рост в метрах: '))
+        if user_height <= 0:
+            print('Пожалуйста введите число больше 0')
+            continue
         break
     except ValueError:
         print('Пожалуйста, введите дробное число с "."')
