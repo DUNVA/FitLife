@@ -1,7 +1,7 @@
 STANDART_WATER_BALANCE = 30
 WATER_SCALE = 1000
-UPPER_STRING_LENGTH = 11
-LOWER_STRING_LENGTH = 35
+UPPER_STRING = 11
+LOWER_STRING = 35
 
 user_name = str.title(input('Добро пожаловать!, Введите свое имя: '))
 
@@ -49,10 +49,9 @@ body_mass_index = user_weight / (user_height**2)
 water_ml = user_weight * STANDART_WATER_BALANCE
 water_l = water_ml / WATER_SCALE
 
-
-print(f"{''}\n{'*' * UPPER_STRING_LENGTH}ОТЧЕТ FitLife{'*' * UPPER_STRING_LENGTH}")
+print(f"{''}\n{'*' * UPPER_STRING}ОТЧЕТ FitLife{'*' * UPPER_STRING}")
 print(f'Отчет для пользователя: {user_name} ({user_age} лет)')
 print(f'Ваш индекс массы тела (ИМТ): {round(body_mass_index, 1)}')
 print(f'Ваша рекомендуемая норма воды: {round(water_l, 2)}')
-print(f"{'*' * LOWER_STRING_LENGTH}\n{' '}")
+print(f"{'*' * LOWER_STRING}\n{' '}")
 print('Будьте здоровы! Берегите себя и своих близких\n')
